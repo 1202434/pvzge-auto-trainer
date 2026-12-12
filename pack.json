@@ -1,0 +1,17 @@
+{
+  "uuid": "local.pvz2cn.autotrainer",
+  "name": "自动修改器（自动收集 / 无冷却 / 无融合上限）",
+  "version": "1.0.4",
+  "packFormatVersion": 1,
+  "apiVersion": 2,
+  "gameVersion": "0.16.31",
+  "gpNextVersion": ">=1.5.6",
+  "author": "lenovo",
+  "capabilities": ["js"],
+  "requiredGpNextFeatures": ["experimental.jsModding"],
+  "js": {
+    "entry": "scripts/main.js",
+    "reloadable": true
+  },
+  "description": "启动后自动开启：自动收集掉落物、植物卡无冷却、解除融合数量限制。"
+}
